@@ -3398,7 +3398,7 @@
           <GUIMain>
             <NormalGUI>
               <BackgroundColor>0</BackgroundColor>
-              <BackgroundImage>242</BackgroundImage>
+              <BackgroundImage>240</BackgroundImage>
               <BorderColor>0</BorderColor>
               <Clickable>True</Clickable>
               <Height>800</Height>
@@ -3422,12 +3422,12 @@
                 <ClipImage>False</ClipImage>
                 <Enabled>True</Enabled>
                 <Font>0</Font>
-                <Height>75</Height>
+                <Height>78</Height>
                 <ID>0</ID>
-                <Image>255</Image>
-                <Left>143</Left>
+                <Image>241</Image>
+                <Left>121</Left>
                 <Locked>False</Locked>
-                <MouseoverImage>256</MouseoverImage>
+                <MouseoverImage>243</MouseoverImage>
                 <Name>btnContinue</Name>
                 <NewModeNumber>0</NewModeNumber>
                 <OnClick>btnContinue_OnClick</OnClick>
@@ -3437,10 +3437,10 @@
                 <TextColor>0</TextColor>
                 <TextPaddingHorizontal>2</TextPaddingHorizontal>
                 <TextPaddingVertical>2</TextPaddingVertical>
-                <Top>158</Top>
+                <Top>149</Top>
                 <Translated>True</Translated>
                 <Visible>True</Visible>
-                <Width>366</Width>
+                <Width>404</Width>
                 <WrapText>False</WrapText>
                 <ZOrder>0</ZOrder>
               </GUIButton>
@@ -3450,12 +3450,12 @@
                 <ClipImage>False</ClipImage>
                 <Enabled>True</Enabled>
                 <Font>0</Font>
-                <Height>75</Height>
+                <Height>78</Height>
                 <ID>1</ID>
-                <Image>251</Image>
-                <Left>134</Left>
+                <Image>241</Image>
+                <Left>121</Left>
                 <Locked>False</Locked>
-                <MouseoverImage>254</MouseoverImage>
+                <MouseoverImage>243</MouseoverImage>
                 <Name>btnSave_game</Name>
                 <NewModeNumber>0</NewModeNumber>
                 <OnClick>btnSave_game_OnClick</OnClick>
@@ -3465,10 +3465,10 @@
                 <TextColor>0</TextColor>
                 <TextPaddingHorizontal>2</TextPaddingHorizontal>
                 <TextPaddingVertical>2</TextPaddingVertical>
-                <Top>264</Top>
+                <Top>249</Top>
                 <Translated>True</Translated>
                 <Visible>True</Visible>
-                <Width>366</Width>
+                <Width>404</Width>
                 <WrapText>False</WrapText>
                 <ZOrder>1</ZOrder>
               </GUIButton>
@@ -3478,12 +3478,12 @@
                 <ClipImage>False</ClipImage>
                 <Enabled>True</Enabled>
                 <Font>0</Font>
-                <Height>75</Height>
+                <Height>78</Height>
                 <ID>2</ID>
-                <Image>257</Image>
-                <Left>134</Left>
+                <Image>241</Image>
+                <Left>121</Left>
                 <Locked>False</Locked>
-                <MouseoverImage>258</MouseoverImage>
+                <MouseoverImage>243</MouseoverImage>
                 <Name>btn_load_in_game</Name>
                 <NewModeNumber>0</NewModeNumber>
                 <OnClick>btn_load_in_game_OnClick</OnClick>
@@ -3493,10 +3493,10 @@
                 <TextColor>0</TextColor>
                 <TextPaddingHorizontal>2</TextPaddingHorizontal>
                 <TextPaddingVertical>2</TextPaddingVertical>
-                <Top>367</Top>
+                <Top>347</Top>
                 <Translated>True</Translated>
                 <Visible>True</Visible>
-                <Width>366</Width>
+                <Width>404</Width>
                 <WrapText>False</WrapText>
                 <ZOrder>2</ZOrder>
               </GUIButton>
@@ -3506,12 +3506,12 @@
                 <ClipImage>False</ClipImage>
                 <Enabled>True</Enabled>
                 <Font>0</Font>
-                <Height>75</Height>
+                <Height>78</Height>
                 <ID>3</ID>
-                <Image>259</Image>
-                <Left>143</Left>
+                <Image>241</Image>
+                <Left>121</Left>
                 <Locked>False</Locked>
-                <MouseoverImage>260</MouseoverImage>
+                <MouseoverImage>243</MouseoverImage>
                 <Name>btnSettings</Name>
                 <NewModeNumber>0</NewModeNumber>
                 <OnClick />
@@ -3521,10 +3521,10 @@
                 <TextColor>0</TextColor>
                 <TextPaddingHorizontal>2</TextPaddingHorizontal>
                 <TextPaddingVertical>2</TextPaddingVertical>
-                <Top>469</Top>
+                <Top>447</Top>
                 <Translated>True</Translated>
                 <Visible>True</Visible>
-                <Width>366</Width>
+                <Width>404</Width>
                 <WrapText>False</WrapText>
                 <ZOrder>3</ZOrder>
               </GUIButton>
@@ -3534,12 +3534,12 @@
                 <ClipImage>False</ClipImage>
                 <Enabled>True</Enabled>
                 <Font>0</Font>
-                <Height>75</Height>
+                <Height>78</Height>
                 <ID>4</ID>
-                <Image>261</Image>
-                <Left>143</Left>
+                <Image>241</Image>
+                <Left>121</Left>
                 <Locked>False</Locked>
-                <MouseoverImage>262</MouseoverImage>
+                <MouseoverImage>243</MouseoverImage>
                 <Name>btnExit</Name>
                 <NewModeNumber>0</NewModeNumber>
                 <OnClick>btnExit_OnClick</OnClick>
@@ -3549,13 +3549,103 @@
                 <TextColor>0</TextColor>
                 <TextPaddingHorizontal>2</TextPaddingHorizontal>
                 <TextPaddingVertical>2</TextPaddingVertical>
-                <Top>574</Top>
+                <Top>545</Top>
                 <Translated>True</Translated>
                 <Visible>True</Visible>
-                <Width>366</Width>
+                <Width>404</Width>
                 <WrapText>False</WrapText>
                 <ZOrder>4</ZOrder>
               </GUIButton>
+              <GUILabel>
+                <Clickable>True</Clickable>
+                <Enabled>True</Enabled>
+                <Font>8</Font>
+                <Height>56</Height>
+                <ID>5</ID>
+                <Left>134</Left>
+                <Locked>False</Locked>
+                <Name>lbl_MEGA_continue</Name>
+                <Text xml:space="preserve">П Р О Д О Л Ж И Т Ь</Text>
+                <TextAlignment>MiddleCenter</TextAlignment>
+                <TextColor>65535</TextColor>
+                <Top>156</Top>
+                <Translated>True</Translated>
+                <Visible>True</Visible>
+                <Width>378</Width>
+                <ZOrder>5</ZOrder>
+              </GUILabel>
+              <GUILabel>
+                <Clickable>True</Clickable>
+                <Enabled>True</Enabled>
+                <Font>8</Font>
+                <Height>56</Height>
+                <ID>6</ID>
+                <Left>134</Left>
+                <Locked>False</Locked>
+                <Name>lbl_MEGA_save</Name>
+                <Text xml:space="preserve">С О Х Р А Н И Т Ь</Text>
+                <TextAlignment>MiddleCenter</TextAlignment>
+                <TextColor>65535</TextColor>
+                <Top>257</Top>
+                <Translated>True</Translated>
+                <Visible>True</Visible>
+                <Width>378</Width>
+                <ZOrder>6</ZOrder>
+              </GUILabel>
+              <GUILabel>
+                <Clickable>True</Clickable>
+                <Enabled>True</Enabled>
+                <Font>8</Font>
+                <Height>56</Height>
+                <ID>7</ID>
+                <Left>134</Left>
+                <Locked>False</Locked>
+                <Name>lbl_MEGA_load</Name>
+                <Text xml:space="preserve">З А Г Р У З И Т Ь</Text>
+                <TextAlignment>MiddleCenter</TextAlignment>
+                <TextColor>65535</TextColor>
+                <Top>355</Top>
+                <Translated>True</Translated>
+                <Visible>True</Visible>
+                <Width>378</Width>
+                <ZOrder>7</ZOrder>
+              </GUILabel>
+              <GUILabel>
+                <Clickable>True</Clickable>
+                <Enabled>True</Enabled>
+                <Font>8</Font>
+                <Height>56</Height>
+                <ID>8</ID>
+                <Left>134</Left>
+                <Locked>False</Locked>
+                <Name>lbl_MEGA_settings</Name>
+                <Text xml:space="preserve">Н А С Т Р О Й К И</Text>
+                <TextAlignment>MiddleCenter</TextAlignment>
+                <TextColor>65535</TextColor>
+                <Top>455</Top>
+                <Translated>True</Translated>
+                <Visible>True</Visible>
+                <Width>378</Width>
+                <ZOrder>8</ZOrder>
+              </GUILabel>
+              <GUILabel>
+                <Clickable>True</Clickable>
+                <Enabled>True</Enabled>
+                <Font>8</Font>
+                <Height>56</Height>
+                <ID>9</ID>
+                <Left>134</Left>
+                <Locked>False</Locked>
+                <Name>lbl_MEGA_exit</Name>
+                <Text xml:space="preserve">В Ы Й Т И</Text>
+                <TextAlignment>MiddleCenter</TextAlignment>
+                <TextColor>65535</TextColor>
+                <Top>553</Top>
+                <Translated>True</Translated>
+                <Visible>True</Visible>
+                <Width>378</Width>
+                <ZOrder>9</ZOrder>
+              </GUILabel>
             </Controls>
           </GUIMain>
           <GUIMain>
@@ -13083,6 +13173,54 @@ stop
                   <OffsetY>0</OffsetY>
                   <ImportHeight>148</ImportHeight>
                   <ImportWidth>314</ImportWidth>
+                  <ImportAsTile>False</ImportAsTile>
+                  <Frame>0</Frame>
+                  <RemapToGamePalette>True</RemapToGamePalette>
+                  <RemapToRoomPalette>False</RemapToRoomPalette>
+                  <ImportMethod>LeaveAsIs</ImportMethod>
+                  <TransparentColorIndex>0</TransparentColorIndex>
+                  <ImportAlphaChannel>True</ImportAlphaChannel>
+                </Source>
+              </Sprite>
+              <Sprite Slot="240" Width="644" Height="799" ColorDepth="32" Resolution="Real" AlphaChannel="True">
+                <Source>
+                  <FileName>Assets/Меню игры/Меню в игре/Панель меню в игре.png</FileName>
+                  <OffsetX>0</OffsetX>
+                  <OffsetY>0</OffsetY>
+                  <ImportHeight>799</ImportHeight>
+                  <ImportWidth>644</ImportWidth>
+                  <ImportAsTile>False</ImportAsTile>
+                  <Frame>0</Frame>
+                  <RemapToGamePalette>True</RemapToGamePalette>
+                  <RemapToRoomPalette>False</RemapToRoomPalette>
+                  <ImportMethod>LeaveAsIs</ImportMethod>
+                  <TransparentColorIndex>0</TransparentColorIndex>
+                  <ImportAlphaChannel>True</ImportAlphaChannel>
+                </Source>
+              </Sprite>
+              <Sprite Slot="241" Width="404" Height="78" ColorDepth="32" Resolution="Real" AlphaChannel="True">
+                <Source>
+                  <FileName>Assets/Меню игры/Меню в игре/Кнопка меню в игре.png</FileName>
+                  <OffsetX>0</OffsetX>
+                  <OffsetY>0</OffsetY>
+                  <ImportHeight>78</ImportHeight>
+                  <ImportWidth>404</ImportWidth>
+                  <ImportAsTile>False</ImportAsTile>
+                  <Frame>0</Frame>
+                  <RemapToGamePalette>True</RemapToGamePalette>
+                  <RemapToRoomPalette>False</RemapToRoomPalette>
+                  <ImportMethod>LeaveAsIs</ImportMethod>
+                  <TransparentColorIndex>0</TransparentColorIndex>
+                  <ImportAlphaChannel>True</ImportAlphaChannel>
+                </Source>
+              </Sprite>
+              <Sprite Slot="243" Width="404" Height="78" ColorDepth="32" Resolution="Real" AlphaChannel="True">
+                <Source>
+                  <FileName>Assets/Меню игры/Меню в игре/Кнопка в меню - подсвет.png</FileName>
+                  <OffsetX>0</OffsetX>
+                  <OffsetY>0</OffsetY>
+                  <ImportHeight>78</ImportHeight>
+                  <ImportWidth>404</ImportWidth>
                   <ImportAsTile>False</ImportAsTile>
                   <Frame>0</Frame>
                   <RemapToGamePalette>True</RemapToGamePalette>
