@@ -4518,7 +4518,7 @@
                 <ID>1</ID>
                 <Image>28</Image>
                 <Name>iDino</Name>
-                <PlayerStartsWithItem>True</PlayerStartsWithItem>
+                <PlayerStartsWithItem>False</PlayerStartsWithItem>
                 <Properties>
                   <CustomProperty>
                     <Name>Description</Name>
@@ -4542,7 +4542,7 @@
                 <ID>2</ID>
                 <Image>33</Image>
                 <Name>iCigarettes</Name>
-                <PlayerStartsWithItem>True</PlayerStartsWithItem>
+                <PlayerStartsWithItem>False</PlayerStartsWithItem>
                 <Properties>
                   <CustomProperty>
                     <Name>Description</Name>
@@ -4936,7 +4936,7 @@
                 <ID>7</ID>
                 <Image>282</Image>
                 <Name>iNote</Name>
-                <PlayerStartsWithItem>True</PlayerStartsWithItem>
+                <PlayerStartsWithItem>False</PlayerStartsWithItem>
                 <Properties>
                   <CustomProperty>
                     <Name>Description</Name>
@@ -4960,7 +4960,7 @@
                 <ID>13</ID>
                 <Image>117</Image>
                 <Name>iArmature</Name>
-                <PlayerStartsWithItem>True</PlayerStartsWithItem>
+                <PlayerStartsWithItem>False</PlayerStartsWithItem>
                 <Properties>
                   <CustomProperty>
                     <Name>Description</Name>
@@ -4984,7 +4984,7 @@
                 <ID>22</ID>
                 <Image>155</Image>
                 <Name>iBread</Name>
-                <PlayerStartsWithItem>True</PlayerStartsWithItem>
+                <PlayerStartsWithItem>False</PlayerStartsWithItem>
                 <Properties>
                   <CustomProperty>
                     <Name>Description</Name>
@@ -11015,7 +11015,7 @@ stop
               </Sprite>
               <Sprite Slot="112" Width="356" Height="680" ColorDepth="32" Resolution="Real" AlphaChannel="True">
                 <Source>
-                  <FileName>Assets/Анимация/Дыхание (вправо)/3.png</FileName>
+                  <FileName>Assets/Анимация/Дыхание (вправо)/3(1).png</FileName>
                   <OffsetX>0</OffsetX>
                   <OffsetY>0</OffsetY>
                   <ImportHeight>680</ImportHeight>
@@ -11063,7 +11063,7 @@ stop
               </Sprite>
               <Sprite Slot="106" Width="356" Height="680" ColorDepth="32" Resolution="Real" AlphaChannel="True">
                 <Source>
-                  <FileName>Assets/Анимация/Дыхание (влево)/3.png</FileName>
+                  <FileName>Assets/Анимация/Дыхание (влево)/3(1).png</FileName>
                   <OffsetX>0</OffsetX>
                   <OffsetY>0</OffsetY>
                   <ImportHeight>680</ImportHeight>
@@ -13013,7 +13013,7 @@ stop
           </Sprite>
           <Sprite Slot="7" Width="353" Height="680" ColorDepth="32" Resolution="Real" AlphaChannel="True">
             <Source>
-              <FileName>Assets/Идет вправо/redblanket_httpss_mj_runK-YHoCs_-kI_walking_ - ar_67128_ - vide_5f3d6025-f0ef-4b9e-99ad-9cae8072efe5_2_001.png</FileName>
+              <FileName>Assets/Идет вправо/Вправо5.png</FileName>
               <OffsetX>0</OffsetX>
               <OffsetY>0</OffsetY>
               <ImportHeight>680</ImportHeight>
@@ -13029,7 +13029,7 @@ stop
           </Sprite>
           <Sprite Slot="8" Width="353" Height="680" ColorDepth="32" Resolution="Real" AlphaChannel="True">
             <Source>
-              <FileName>Assets/Идет вправо/redblanket_httpss_mj_runK-YHoCs_-kI_walking_ - ar_67128_ - vide_5f3d6025-f0ef-4b9e-99ad-9cae8072efe5_2_002.png</FileName>
+              <FileName>Assets/Идет вправо/Вправо6.png</FileName>
               <OffsetX>0</OffsetX>
               <OffsetY>0</OffsetY>
               <ImportHeight>680</ImportHeight>
@@ -13045,7 +13045,7 @@ stop
           </Sprite>
           <Sprite Slot="9" Width="353" Height="680" ColorDepth="32" Resolution="Real" AlphaChannel="True">
             <Source>
-              <FileName>Assets/Идет вправо/redblanket_httpss_mj_runK-YHoCs_-kI_walking_ - ar_67128_ - vide_5f3d6025-f0ef-4b9e-99ad-9cae8072efe5_2_003.png</FileName>
+              <FileName>Assets/Идет вправо/Вправо7.png</FileName>
               <OffsetX>0</OffsetX>
               <OffsetY>0</OffsetY>
               <ImportHeight>680</ImportHeight>
@@ -13061,7 +13061,7 @@ stop
           </Sprite>
           <Sprite Slot="10" Width="353" Height="680" ColorDepth="32" Resolution="Real" AlphaChannel="True">
             <Source>
-              <FileName>Assets/Идет вправо/redblanket_httpss_mj_runK-YHoCs_-kI_walking_ - ar_67128_ - vide_5f3d6025-f0ef-4b9e-99ad-9cae8072efe5_2_004.png</FileName>
+              <FileName>Assets/Идет вправо/Вправо8.png</FileName>
               <OffsetX>0</OffsetX>
               <OffsetY>0</OffsetY>
               <ImportHeight>680</ImportHeight>
@@ -13077,7 +13077,7 @@ stop
           </Sprite>
           <Sprite Slot="11" Width="353" Height="680" ColorDepth="32" Resolution="Real" AlphaChannel="False">
             <Source>
-              <FileName>Assets/Идет вправо/redblanket_httpss_mj_runK-YHoCs_-kI_walking_ - ar_67128_ - vide_5f3d6025-f0ef-4b9e-99ad-9cae8072efe5_2_005.png</FileName>
+              <FileName>Assets/Идет вправо/Вправо9.png</FileName>
               <OffsetX>0</OffsetX>
               <OffsetY>0</OffsetY>
               <ImportHeight>680</ImportHeight>
@@ -13093,7 +13093,7 @@ stop
           </Sprite>
           <Sprite Slot="12" Width="353" Height="680" ColorDepth="32" Resolution="Real" AlphaChannel="True">
             <Source>
-              <FileName>Assets/Идет влево/redblanket_httpss_mj_runK-YHoCs_.png</FileName>
+              <FileName>Assets/Идет влево/Влево1.png</FileName>
               <OffsetX>0</OffsetX>
               <OffsetY>0</OffsetY>
               <ImportHeight>680</ImportHeight>
@@ -13109,7 +13109,7 @@ stop
           </Sprite>
           <Sprite Slot="13" Width="353" Height="680" ColorDepth="32" Resolution="Real" AlphaChannel="True">
             <Source>
-              <FileName>Assets/Идет влево/redblanket_httpss_mj_run1oMlVMvV (1).png</FileName>
+              <FileName>Assets/Идет влево/Влево2.png</FileName>
               <OffsetX>0</OffsetX>
               <OffsetY>0</OffsetY>
               <ImportHeight>680</ImportHeight>
@@ -13125,7 +13125,7 @@ stop
           </Sprite>
           <Sprite Slot="14" Width="353" Height="680" ColorDepth="32" Resolution="Real" AlphaChannel="True">
             <Source>
-              <FileName>Assets/Идет влево/redblanket_httpss_mj_run1oMlVMvV (2).png</FileName>
+              <FileName>Assets/Идет влево/Влево3.png</FileName>
               <OffsetX>0</OffsetX>
               <OffsetY>0</OffsetY>
               <ImportHeight>680</ImportHeight>
@@ -13141,7 +13141,7 @@ stop
           </Sprite>
           <Sprite Slot="15" Width="353" Height="680" ColorDepth="32" Resolution="Real" AlphaChannel="True">
             <Source>
-              <FileName>Assets/Идет влево/redblanket_httpss_mj_run1oMlVMvV (3).png</FileName>
+              <FileName>Assets/Идет влево/Влево4.png</FileName>
               <OffsetX>0</OffsetX>
               <OffsetY>0</OffsetY>
               <ImportHeight>680</ImportHeight>
@@ -13157,7 +13157,7 @@ stop
           </Sprite>
           <Sprite Slot="16" Width="353" Height="680" ColorDepth="32" Resolution="Real" AlphaChannel="True">
             <Source>
-              <FileName>Assets/Идет влево/redblanket_httpss_mj_run1oMlVMvV.png</FileName>
+              <FileName>Assets/Идет влево/Влево5.png</FileName>
               <OffsetX>0</OffsetX>
               <OffsetY>0</OffsetY>
               <ImportHeight>680</ImportHeight>
@@ -13173,7 +13173,7 @@ stop
           </Sprite>
           <Sprite Slot="17" Width="353" Height="680" ColorDepth="32" Resolution="Real" AlphaChannel="True">
             <Source>
-              <FileName>Assets/Идет влево/redblanket_httpss_mj_runK-YHoCs_ (1).png</FileName>
+              <FileName>Assets/Идет влево/Влево6.png</FileName>
               <OffsetX>0</OffsetX>
               <OffsetY>0</OffsetY>
               <ImportHeight>680</ImportHeight>
@@ -13189,7 +13189,7 @@ stop
           </Sprite>
           <Sprite Slot="18" Width="353" Height="680" ColorDepth="32" Resolution="Real" AlphaChannel="True">
             <Source>
-              <FileName>Assets/Идет влево/redblanket_httpss_mj_runK-YHoCs_ (2).png</FileName>
+              <FileName>Assets/Идет влево/Влево7.png</FileName>
               <OffsetX>0</OffsetX>
               <OffsetY>0</OffsetY>
               <ImportHeight>680</ImportHeight>
@@ -13205,7 +13205,7 @@ stop
           </Sprite>
           <Sprite Slot="19" Width="353" Height="680" ColorDepth="32" Resolution="Real" AlphaChannel="True">
             <Source>
-              <FileName>Assets/Идет влево/redblanket_httpss_mj_runK-YHoCs_ (3).png</FileName>
+              <FileName>Assets/Идет влево/Влево8.png</FileName>
               <OffsetX>0</OffsetX>
               <OffsetY>0</OffsetY>
               <ImportHeight>680</ImportHeight>
@@ -13221,7 +13221,7 @@ stop
           </Sprite>
           <Sprite Slot="20" Width="353" Height="680" ColorDepth="32" Resolution="Real" AlphaChannel="False">
             <Source>
-              <FileName>Assets/Идет влево/redblanket_httpss_mj_runK-YHoCs_ (4).png</FileName>
+              <FileName>Assets/Идет влево/Влево9.png</FileName>
               <OffsetX>0</OffsetX>
               <OffsetY>0</OffsetY>
               <ImportHeight>680</ImportHeight>
@@ -13343,22 +13343,6 @@ stop
               <RemapToGamePalette>True</RemapToGamePalette>
               <RemapToRoomPalette>False</RemapToRoomPalette>
               <ImportMethod>TopLeft</ImportMethod>
-              <TransparentColorIndex>0</TransparentColorIndex>
-              <ImportAlphaChannel>True</ImportAlphaChannel>
-            </Source>
-          </Sprite>
-          <Sprite Slot="34" Width="687" Height="97" ColorDepth="32" Resolution="Real" AlphaChannel="True">
-            <Source>
-              <FileName>Assets/redb666lanket_httpss.mj.runkgPjJKa9gwQ_picture_frame_ - ar_41_ - s_57cbc6e7-ba7d-4f87-bd61-39711be6d324_2.png</FileName>
-              <OffsetX>0</OffsetX>
-              <OffsetY>0</OffsetY>
-              <ImportHeight>97</ImportHeight>
-              <ImportWidth>687</ImportWidth>
-              <ImportAsTile>False</ImportAsTile>
-              <Frame>0</Frame>
-              <RemapToGamePalette>True</RemapToGamePalette>
-              <RemapToRoomPalette>False</RemapToRoomPalette>
-              <ImportMethod>BottomLeft</ImportMethod>
               <TransparentColorIndex>0</TransparentColorIndex>
               <ImportAlphaChannel>True</ImportAlphaChannel>
             </Source>
