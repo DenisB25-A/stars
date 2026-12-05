@@ -3116,9 +3116,9 @@
                 <Left>0</Left>
                 <Locked>False</Locked>
                 <MouseoverImage>287</MouseoverImage>
-                <Name>Button6</Name>
+                <Name>btn_loadgame</Name>
                 <NewModeNumber>0</NewModeNumber>
-                <OnClick />
+                <OnClick>btn_loadgame_OnClick</OnClick>
                 <PushedImage>0</PushedImage>
                 <Text xml:space="preserve">New Button</Text>
                 <TextAlignment>TopCenter</TextAlignment>
@@ -3484,9 +3484,9 @@
                 <Left>134</Left>
                 <Locked>False</Locked>
                 <MouseoverImage>258</MouseoverImage>
-                <Name>Button5</Name>
+                <Name>btn_load_in_game</Name>
                 <NewModeNumber>0</NewModeNumber>
-                <OnClick />
+                <OnClick>btn_load_in_game_OnClick</OnClick>
                 <PushedImage>0</PushedImage>
                 <Text xml:space="preserve">New Button</Text>
                 <TextAlignment>TopCenter</TextAlignment>
