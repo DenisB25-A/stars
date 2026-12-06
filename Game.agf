@@ -4501,6 +4501,83 @@
             </NormalGUI>
             <Controls />
           </GUIMain>
+          <GUIMain>
+            <NormalGUI>
+              <BackgroundColor>32</BackgroundColor>
+              <BackgroundImage>0</BackgroundImage>
+              <BorderColor>0</BorderColor>
+              <Clickable>False</Clickable>
+              <Height>1080</Height>
+              <ID>23</ID>
+              <Left>0</Left>
+              <Name>gDemoEnd</Name>
+              <OnClick />
+              <PopupStyle>Normal</PopupStyle>
+              <PopupYPos>0</PopupYPos>
+              <ScriptModule>GlobalScript.asc</ScriptModule>
+              <Top>0</Top>
+              <Transparency>0</Transparency>
+              <Visible>False</Visible>
+              <Width>1920</Width>
+              <ZOrder>200</ZOrder>
+            </NormalGUI>
+            <Controls>
+              <GUILabel>
+                <Clickable>False</Clickable>
+                <Enabled>True</Enabled>
+                <Font>9</Font>
+                <Height>100</Height>
+                <ID>0</ID>
+                <Left>210</Left>
+                <Locked>False</Locked>
+                <Name>lblEndTitle</Name>
+                <Text xml:space="preserve">З В Е З Д Ы  В  Ш К А Ф У</Text>
+                <TextAlignment>MiddleCenter</TextAlignment>
+                <TextColor>65535</TextColor>
+                <Top>380</Top>
+                <Translated>True</Translated>
+                <Visible>False</Visible>
+                <Width>1500</Width>
+                <ZOrder>0</ZOrder>
+              </GUILabel>
+              <GUILabel>
+                <Clickable>False</Clickable>
+                <Enabled>True</Enabled>
+                <Font>8</Font>
+                <Height>80</Height>
+                <ID>1</ID>
+                <Left>210</Left>
+                <Locked>False</Locked>
+                <Name>lblEndContinue</Name>
+                <Text xml:space="preserve">Продолжение следует...</Text>
+                <TextAlignment>MiddleCenter</TextAlignment>
+                <TextColor>65535</TextColor>
+                <Top>500</Top>
+                <Translated>True</Translated>
+                <Visible>False</Visible>
+                <Width>1500</Width>
+                <ZOrder>1</ZOrder>
+              </GUILabel>
+              <GUILabel>
+                <Clickable>False</Clickable>
+                <Enabled>True</Enabled>
+                <Font>8</Font>
+                <Height>80</Height>
+                <ID>2</ID>
+                <Left>210</Left>
+                <Locked>False</Locked>
+                <Name>lblEndThanks</Name>
+                <Text xml:space="preserve">Спасибо за прохождение тестовой версии</Text>
+                <TextAlignment>MiddleCenter</TextAlignment>
+                <TextColor>65535</TextColor>
+                <Top>680</Top>
+                <Translated>True</Translated>
+                <Visible>False</Visible>
+                <Width>1500</Width>
+                <ZOrder>2</ZOrder>
+              </GUILabel>
+            </Controls>
+          </GUIMain>
         </GUIs>
       </GUIFolder>
     </GUIs>
@@ -4810,7 +4887,7 @@
                 <Properties>
                   <CustomProperty>
                     <Name>Description</Name>
-                    <Value xml:space="preserve">Это же легендарная "Звездочка". Как могло прийти в голову ее выбросить?</Value>
+                    <Value xml:space="preserve">Это же легендарная «Звездочка». Как могло прийти в голову ее выбросить?</Value>
                   </CustomProperty>
                 </Properties>
                 <Interactions>
@@ -5452,8 +5529,8 @@
             <SpeechAnimationDelay>0</SpeechAnimationDelay>
             <SpeechColor>65535</SpeechColor>
             <SpeechView>0</SpeechView>
-            <StartX>0</StartX>
-            <StartY>0</StartY>
+            <StartX>583</StartX>
+            <StartY>996</StartY>
             <StartingRoom>99</StartingRoom>
             <ThinkingView>0</ThinkingView>
             <TurnBeforeWalking>False</TurnBeforeWalking>
@@ -6090,13 +6167,13 @@ return
   if (Game.DoOnceOnly("room27_search_trash"))
   {
     TypeText("Пальцы касаются чего-то мягкого и липкого. Вы тут же отдергиваете руку, чувствуя, как к горлу подкатывает рвотный позыв.");
-    TypeText("Чем я вообще занимаюсь?");
-    TypeText("Зачем копаюсь в помойном ведре? Неужели я правда опустился так низко?");
+    TypeText("Чем я вообще занимаюсь? Зачем копаюсь в помойном ведре?");
+    TypeText("Неужели я правда опустился так низко?");
     ChangeMood(-1);
   }
   else
   {
-    TypeText("Вы с сомнением осматриваете вонючую кучу. Нет уж. Лезть туда руками я больше не собираюсь.");
+    TypeText("Вы с сомнением осматриваете вонючую кучу. Нет уж. Лезть туда я больше не собираюсь.");
   }
 option-on 1;
 option-on 3;
@@ -7840,7 +7917,7 @@ stop
 @3
   aComputer_keyboard.Play();
   TypeText("...");
-  TypeText("Что он вообще о себе вообразил? Давно следовало послать этого надоедливого хренососа. Будто камень с души.");
+  TypeText("Что он вообще о себе вообразил? Давно следовало послать этого хренососа. Будто камень с души.");
   ChangeMood(1);
   EmailState[4] = 3;
 run-script 1
@@ -7972,8 +8049,11 @@ stop
 return
 @1
   TypeText("Вы осторожно протягиваете руку в темноту и пытаетесь хоть что-то нащупать.");
-  ChangeMood(-1);
+  FadeOut(3);
+  Wait(80);
+  FadeIn(64);
   aHeartbeat.Play();
+  ChangeMood(-1);
   TypeText("Секунду спустя - резко отдергиваете ее, вскрикиваете и от неожиданности валитесь на пол.");
   TypeText("По вашей руке только что что-то проползло.");
 option-off 1
@@ -7983,7 +8063,7 @@ stop
   TypeText("Вы снова наклоняетесь и еще раз с опаской ощупываете пространство.");
   TypeText("Под пальцами - только пыль, высохшие трупики мух. И какой-то листок, затерявшийся у самой стены. Вы осторожно вытягиваете его на свет.");
   ReadAndAddNote(7);
-  TypeText("Это рисунок. Но что он здесь делает?");
+  TypeText("Это... мой детский рисунок.");
   dDark_hole.SetOptionState(2, eOptionOffForever);
 stop
 @3
@@ -8058,7 +8138,7 @@ return
 @1
   TypeText("Антон: Погоди. Это... ты что-ли говорящий?");
   TypeText("~Динозавр: Я просто должен тебя предупредить. Тебя не было слишком давно, Антон. Дом больше не помнит тебя. Здесь ты - чужой.");
-  TypeText("~Динозавр: Они пока тебя не замечают. Но если переступишь границу - обратят внимание.");
+  TypeText("~Динозавр: Пока что они тебя не замечают. Но если переступишь границу - обратят внимание.");
 option-off 1
 option-off 2
 option-off 3
@@ -8073,7 +8153,7 @@ return
 @2
   TypeText("Антон: Ну все. Похоже я рехнулся. Разговариваю с игрушечным динозавром.");
   TypeText("~Динозавр: Я просто должен тебя предупредить. Тебя не было слишком давно, Антон. Дом больше не помнит тебя. Здесь ты - чужой.");
-  TypeText("~Динозавр: Они пока тебя не замечают. Но если переступишь границу - обратят внимание.");
+  TypeText("~Динозавр: Пока что они тебя не замечают. Но если переступишь границу - обратят внимание.");
 option-off 1
 option-off 2
 option-off 3
@@ -8088,7 +8168,7 @@ return
 @3
   TypeText("Антон: Так ведь и ты - говорящая игрушка. Значит и в дверь нарисованную можно войти.");
   TypeText("~Динозавр: Я просто должен тебя предупредить. Тебя не было слишком давно, Антон. Дом больше не помнит тебя. Здесь ты - чужой.");
-  TypeText("~Динозавр: Они пока тебя не замечают. Но если переступишь границу - обратят внимание.");
+  TypeText("~Динозавр: Пока что они тебя не замечают. Но если переступишь границу - обратят внимание.");
 option-off 1
 option-off 2
 option-off 3
@@ -8150,7 +8230,7 @@ option-off 7
 return
 @8
   TypeText("Антон: Ладно. Что ж, спасибо, что предупредил.");
-  TypeText("~Динозавр: Мы снова сможем говорить, когда придет время.");
+  TypeText("~Динозавр: Пока, Антон. Мы снова сможем говорить, когда придет время.");
   Dino = 1;
   player.ChangeRoom(25, 1580, 850, eDirectionRight);
 stop
@@ -17537,7 +17617,7 @@ See KeyboardMovement.txt for details.
                 <BundlingType>InGameEXE</BundlingType>
                 <DefaultPriority>Inherit</DefaultPriority>
                 <DefaultRepeat>Inherit</DefaultRepeat>
-                <DefaultVolume>-1</DefaultVolume>
+                <DefaultVolume>100</DefaultVolume>
                 <FileType>MP3</FileType>
                 <ID>55</ID>
                 <Index>58</Index>
