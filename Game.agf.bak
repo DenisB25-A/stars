@@ -2272,9 +2272,9 @@
                 <Left>2</Left>
                 <Locked>False</Locked>
                 <MouseoverImage>293</MouseoverImage>
-                <Name>Button7</Name>
+                <Name>btn_Settings</Name>
                 <NewModeNumber>0</NewModeNumber>
-                <OnClick />
+                <OnClick>btn_Settings_OnClick</OnClick>
                 <PushedImage>0</PushedImage>
                 <Text xml:space="preserve">New Button</Text>
                 <TextAlignment>TopCenter</TextAlignment>
@@ -2364,7 +2364,7 @@
                 <Text>Настройки</Text>
                 <TextAlignment>MiddleCenter</TextAlignment>
                 <TextColor>44372</TextColor>
-                <Top>406</Top>
+                <Top>407</Top>
                 <Translated>True</Translated>
                 <Visible>True</Visible>
                 <Width>386</Width>
@@ -2642,7 +2642,7 @@
                 <MouseoverImage>243</MouseoverImage>
                 <Name>btnSettings</Name>
                 <NewModeNumber>0</NewModeNumber>
-                <OnClick />
+                <OnClick>btnSettings_OnClick</OnClick>
                 <PushedImage>0</PushedImage>
                 <Text xml:space="preserve">New Button</Text>
                 <TextAlignment>TopCenter</TextAlignment>
@@ -2739,7 +2739,7 @@
                 <ZOrder>7</ZOrder>
               </GUILabel>
               <GUILabel>
-                <Clickable>True</Clickable>
+                <Clickable>False</Clickable>
                 <Enabled>True</Enabled>
                 <Font>8</Font>
                 <Height>56</Height>
@@ -2792,9 +2792,9 @@
               <ScriptModule>GlobalScript.asc</ScriptModule>
               <Top>5</Top>
               <Transparency>0</Transparency>
-              <Visible>True</Visible>
+              <Visible>False</Visible>
               <Width>862</Width>
-              <ZOrder>0</ZOrder>
+              <ZOrder>97</ZOrder>
             </NormalGUI>
             <Controls>
               <GUIButton>
@@ -2867,7 +2867,7 @@
                 <MouseoverImage>252</MouseoverImage>
                 <Name>Back_settings</Name>
                 <NewModeNumber>0</NewModeNumber>
-                <OnClick />
+                <OnClick>Back_settings_OnClick</OnClick>
                 <PushedImage>0</PushedImage>
                 <Text />
                 <TextAlignment>TopCenter</TextAlignment>
